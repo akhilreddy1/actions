@@ -2,7 +2,7 @@ name: WorkFlow
 on: workflow_dispatch
 jobs:
   first-job:
-    runs-on: uubuntu-latest
+    runs-on: self-hosted
     steps:
       - name: print hello!
         run: echo "hello first line"
